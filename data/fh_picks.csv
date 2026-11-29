@@ -323,7 +323,7 @@ date,kickoff_local,league,home,away,probability,home_n,away_n,match_id,superbet_
 2026-11-27,21:00,England: Professional Development League,Cardiff U21,Swansea U21,83.7,7,8,lA3VU9NP,15906575,,goal,0-2,2026-11-27
 2026-11-27,21:00,England: Premier League 2,Fulham U21,Nottingham U21,83.5,6,10,p4HljErn,15906576,,goal,1-1,2026-11-27
 2026-11-27,21:00,Netherlands: Eredivisie,Groningen,Willem II,83.1,7,7,Ozt1SjI6,14764590,1.24,goal,0-1,2026-11-27
-2026-11-27,21:00,Netherlands: Eerste Divisie,Jong AZ,Oss,86.3,7,9,lddEkUpT,15906537,1.22,pending,,
+2026-11-27,21:00,Netherlands: Eerste Divisie,Jong AZ,Oss,86.3,7,9,lddEkUpT,15906537,1.22,void,,2026-11-29
 2026-11-27,21:30,Wales: Cymru South,Carmarthen Town,Pure Swansea,84.4,7,6,8II2HCLc,15906642,1.22,goal,1-2,2026-11-27
 2026-11-27,21:30,Wales: Cymru South,Llanelli,Cardiff Draconians,83.2,7,8,tWGAFjjA,15906643,1.16,goal,1-0,2026-11-27
 2026-11-27,21:30,Wales: Cymru South,Newport City,Pontardawe,86.9,8,5,ldKIDUKM,15906644,1.22,goal,1-1,2026-11-27
@@ -339,13 +339,13 @@ date,kickoff_local,league,home,away,probability,home_n,away_n,match_id,superbet_
 2026-11-28,15:00,Germany: DFB Youth League,Fortuna Koln U19,Wehen U19,89.7,5,6,IJ4DSbCF,15921689,,goal,1-2,2026-11-28
 2026-11-28,17:00,Scotland: Premiership,Dundee Utd,St Johnstone,89.0,6,7,txnbGaNk,15839177,1.26,goal,1-4,2026-11-28
 2026-11-28,20:00,Luxembourg: BGL Ligue,Wiltz,Hostert,89.4,6,6,8f2XGNx8,15938794,,goal,1-0,2026-11-28
-2026-11-29,12:00,Germany: DFB Youth League,Bayern U19,Munich 1860 U19,88.4,9,5,va0ufAV9,15938205,,pending,,
-2026-11-29,13:00,Philippines: PFL,Mendiola FC 1991,Philippine Army,86.4,5,5,GvttO4d5,14909242,,pending,,
-2026-11-29,16:20,Kuwait: Premier League,Al Sahel,Al Shabab,88.9,5,6,Ugz53Vl3,15830320,1.37,pending,,
+2026-11-29,12:00,Germany: DFB Youth League,Bayern U19,Munich 1860 U19,88.4,9,5,va0ufAV9,15938205,,goal,3-1,2026-11-29
+2026-11-29,13:00,Philippines: PFL,Mendiola FC 1991,Philippine Army,86.4,5,5,GvttO4d5,14909242,,goal,2-1,2026-11-29
+2026-11-29,16:20,Kuwait: Premier League,Al Sahel,Al Shabab,88.9,5,6,Ugz53Vl3,15830320,1.37,goal,0-1,2026-11-29
 2026-11-29,17:00,Luxembourg: BGL Ligue,Bissen,Differdange,91.1,6,6,8lP32quC,15938797,,pending,,
-2026-11-29,17:00,England: Premier League 2,Brighton U21,Southampton U21,87.2,7,7,MoAT2iSi,15939001,,pending,,
-2026-11-29,17:00,Scotland: Premiership,Hearts,Celtic,89.5,10,10,nZl6Ewh2,15839596,1.25,pending,,
-2026-11-29,17:00,Luxembourg: BGL Ligue,Jeunesse Esch,Dudelange,90.3,5,6,WQ2LKQft,15938799,,pending,,
-2026-11-29,17:00,Luxembourg: BGL Ligue,Rumelange,Kaerjeng,91.8,6,6,xUtHOZeE,15938795,,pending,,
-2026-11-29,17:00,Luxembourg: BGL Ligue,UNA Strassen,Hesperange,86.6,6,5,0OLe45Aa,15648569,,pending,,
-2026-11-29,17:00,Luxembourg: BGL Ligue,Walferdange,Racing Luxembourg,90.3,5,6,zs4PIq8e,15938793,,pending,,
+2026-11-29,17:00,England: Premier League 2,Brighton U21,Southampton U21,87.2,7,7,MoAT2iSi,15939001,,goal,1-0,2026-11-29
+2026-11-29,17:00,Scotland: Premiership,Hearts,Celtic,89.5,10,10,nZl6Ewh2,15839596,1.25,no_goal,0-0,2026-11-29
+2026-11-29,17:00,Luxembourg: BGL Ligue,Jeunesse Esch,Dudelange,90.3,5,6,WQ2LKQft,15938799,,goal,1-1,2026-11-29
+2026-11-29,17:00,Luxembourg: BGL Ligue,Rumelange,Kaerjeng,91.8,6,6,xUtHOZeE,15938795,,goal,2-3,2026-11-29
+2026-11-29,17:00,Luxembourg: BGL Ligue,UNA Strassen,Hesperange,86.6,6,5,0OLe45Aa,15648569,,goal,0-1,2026-11-29
+2026-11-29,17:00,Luxembourg: BGL Ligue,Walferdange,Racing Luxembourg,90.3,5,6,zs4PIq8e,15938793,,goal,1-1,2026-11-29
