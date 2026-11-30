@@ -332,7 +332,7 @@ date,kickoff_local,league,home,away,probability,home_n,away_n,match_id,superbet_
 2026-11-28,12:00,Germany: DFB Youth League,Freiburg U19,Heidenheim U19,92.8,6,6,dlKeKL15,15921261,,goal,0-1,2026-11-28
 2026-11-28,12:00,Germany: DFB Youth League,Hertha U19,Babelsberg U19,89.6,7,6,dzZ2A12d,15937716,,goal,1-0,2026-11-28
 2026-11-28,12:30,Germany: DFB Youth League,Hamburger SV U19,Magdeburg U19,89.9,5,6,8bhF2bnS,15921258,,goal,1-3,2026-11-28
-2026-11-28,13:30,Germany: DFB Youth League,Chemnitzer FC U19,Cottbus U19,91.9,8,6,nssHJ5uA,15921312,,pending,,
+2026-11-28,13:30,Germany: DFB Youth League,Chemnitzer FC U19,Cottbus U19,91.9,8,6,nssHJ5uA,15921312,,void,,2026-11-30
 2026-11-28,14:00,Germany: DFB Youth League,FSV Frankfurt U19,Mainz U19,89.3,5,5,IaEJ6Hkd,15938206,,goal,0-2,2026-11-28
 2026-11-28,14:00,Germany: DFB Youth League,Meppen U19,Hannover U19,91.2,5,5,KxEqRf7L,15921411,,no_goal,0-0,2026-11-28
 2026-11-28,14:00,Germany: DFB Youth League,Ulm U19,Stuttgarter Kickers U19,91.2,6,6,U1I3IaWH,15921414,,no_goal,0-0,2026-11-28
@@ -349,3 +349,12 @@ date,kickoff_local,league,home,away,probability,home_n,away_n,match_id,superbet_
 2026-11-29,17:00,Luxembourg: BGL Ligue,Rumelange,Kaerjeng,91.8,6,6,xUtHOZeE,15938795,,goal,2-3,2026-11-29
 2026-11-29,17:00,Luxembourg: BGL Ligue,UNA Strassen,Hesperange,86.6,6,5,0OLe45Aa,15648569,,goal,0-1,2026-11-29
 2026-11-29,17:00,Luxembourg: BGL Ligue,Walferdange,Racing Luxembourg,90.3,5,6,zs4PIq8e,15938793,,goal,1-1,2026-11-29
+2026-11-30,14:30,Bulgaria: Vtora liga,Marek,Fratria,83.4,8,8,pKZT8bcK,15953507,,pending,,
+2026-11-30,16:00,England: Professional Development League,Swansea U21,Millwall U21,81.6,8,6,Khf1Pmom,15953523,,pending,,
+2026-11-30,18:00,Turkey: Super Lig,Goztepe,Trabzonspor,81.6,6,10,Es68jxid,14780601,1.28,pending,,
+2026-11-30,18:35,Kuwait: Premier League,Kazma SC,Al Fahaheel,89.5,8,7,SrVu5l5D,15797821,1.31,pending,,
+2026-11-30,19:00,Israel: Leumit League,H. Ironi Rishon,Ironi Modiin,83.9,7,7,vcu2lX5t,15953569,1.24,pending,,
+2026-11-30,20:00,Brazil: Carioca Women,Fluminense W,Flamengo W,87.2,7,10,dIqT8oRr,16123485,,pending,,
+2026-11-30,21:00,England: Premier League 2,Bournemouth U21,Reading U21,84.8,6,6,0dBqa9RG,15953586,,pending,,
+2026-11-30,21:00,England: Premier League 2,Everton U21,Leeds U21,80.0,7,9,ELtPvut2,15953587,,pending,,
+2026-11-30,21:00,England: Premier League 2,Newcastle Utd U21,Brentford U21,84.6,10,8,OEIle0Qr,15953591,,pending,,
