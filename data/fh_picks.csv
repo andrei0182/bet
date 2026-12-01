@@ -342,7 +342,7 @@ date,kickoff_local,league,home,away,probability,home_n,away_n,match_id,superbet_
 2026-11-29,12:00,Germany: DFB Youth League,Bayern U19,Munich 1860 U19,88.4,9,5,va0ufAV9,15938205,,goal,3-1,2026-11-29
 2026-11-29,13:00,Philippines: PFL,Mendiola FC 1991,Philippine Army,86.4,5,5,GvttO4d5,14909242,,goal,2-1,2026-11-29
 2026-11-29,16:20,Kuwait: Premier League,Al Sahel,Al Shabab,88.9,5,6,Ugz53Vl3,15830320,1.37,goal,0-1,2026-11-29
-2026-11-29,17:00,Luxembourg: BGL Ligue,Bissen,Differdange,91.1,6,6,8lP32quC,15938797,,pending,,
+2026-11-29,17:00,Luxembourg: BGL Ligue,Bissen,Differdange,91.1,6,6,8lP32quC,15938797,,void,,2026-12-01
 2026-11-29,17:00,England: Premier League 2,Brighton U21,Southampton U21,87.2,7,7,MoAT2iSi,15939001,,goal,1-0,2026-11-29
 2026-11-29,17:00,Scotland: Premiership,Hearts,Celtic,89.5,10,10,nZl6Ewh2,15839596,1.25,no_goal,0-0,2026-11-29
 2026-11-29,17:00,Luxembourg: BGL Ligue,Jeunesse Esch,Dudelange,90.3,5,6,WQ2LKQft,15938799,,goal,1-1,2026-11-29
@@ -358,3 +358,13 @@ date,kickoff_local,league,home,away,probability,home_n,away_n,match_id,superbet_
 2026-11-30,21:00,England: Premier League 2,Bournemouth U21,Reading U21,84.8,6,6,0dBqa9RG,15953586,,goal,1-0,2026-11-30
 2026-11-30,21:00,England: Premier League 2,Everton U21,Leeds U21,80.0,7,9,ELtPvut2,15953587,,goal,1-0,2026-11-30
 2026-11-30,21:00,England: Premier League 2,Newcastle Utd U21,Brentford U21,84.6,10,8,OEIle0Qr,15953591,,goal,1-1,2026-11-30
+2026-12-01,13:00,Portugal: Liga Next Gen U23,Gil Vicente U23,Torreense U23,86.3,5,7,zB1FBZ1n,15968064,,pending,,
+2026-12-01,13:00,Portugal: Liga Next Gen U23,Maritimo U23,SC Farense U23,87.5,5,5,Ui3V7i1B,15968061,,pending,,
+2026-12-01,15:00,England: Professional Development League,Coventry U21,Bristol City U21,85.6,8,7,MuZYwm0t,15968035,,pending,,
+2026-12-01,15:00,England: Professional Development League,Huddersfield U21,Fleetwood U21,87.3,5,7,U5xsxRUh,15968036,,pending,,
+2026-12-01,15:00,England: Professional Development League,Hull U21,Sheffield Utd U21,83.5,8,7,xWukz5a5,15968037,,pending,,
+2026-12-01,15:00,Italy: Coppa Italia Primavera,Monza U20,Entella U19,83.9,7,7,df34GW9b,15968047,,pending,,
+2026-12-01,16:30,Italy: Coppa Italia Primavera,Genoa U20,Empoli U20,85.3,8,7,Kd4lQHOP,16201361,,pending,,
+2026-12-01,18:35,Kuwait: Premier League,Al Kuwait,Al Salmiya,89.5,8,6,tSWX6Az1,15797822,1.25,pending,,
+2026-12-01,21:45,England: Southern League Premier South,Berkhamsted,Basingstoke,84.0,10,10,IP3ejbX0,16062387,1.22,pending,,
+2026-12-01,21:45,England: National League North,Harborough,Radcliffe,82.8,10,9,QmI5tty2,15686496,,pending,,
