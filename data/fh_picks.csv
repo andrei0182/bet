@@ -378,11 +378,11 @@ date,kickoff_local,league,home,away,probability,home_n,away_n,match_id,superbet_
 2026-12-02,21:45,Scotland: Premiership,Kilmarnock,Hibernian,87.2,8,9,Oxq2GKvm,15983625,1.3,no_goal,0-0,2026-12-03
 2026-12-02,21:45,Scotland: Premiership,Rangers,Dundee Utd,88.1,9,7,W2nAEb9a,15983626,1.16,goal,1-0,2026-12-03
 2026-12-02,21:45,Scotland: Premiership,St Johnstone,St. Mirren,85.2,8,8,x0kICxvC,15983627,1.32,goal,0-2,2026-12-03
-2026-12-03,11:00,Myanmar: M League,Ispe FC,Shan Utd,84.8,5,8,UThXZEaN,15691638,,pending,,
-2026-12-03,14:30,Turkey: Turkish Cup,Eyupspor,Musspor,81.7,8,10,QZxrF2H5,15968088,1.19,pending,,
-2026-12-03,14:45,United Arab Emirates: UAE League,Al Wahda,Al Wasl,80.7,6,9,bJqJkmdC,15613975,1.26,pending,,
-2026-12-03,18:00,Bahrain: Premier League,Al Ahli Manama,Al Najma,83.6,5,5,pIIZoak4,16013375,1.3,pending,,
-2026-12-03,18:00,Bahrain: Premier League,Al Ittifaq,Sitra,82.9,5,5,vLFRmLKi,16013374,1.38,pending,,
-2026-12-03,19:00,Croatia: HNL,Rijeka,Din. Zagreb,84.8,8,10,W4Nlhbwh,15644239,1.34,pending,,
+2026-12-03,11:00,Myanmar: M League,Ispe FC,Shan Utd,84.8,5,8,UThXZEaN,15691638,,goal,0-5,2026-12-03
+2026-12-03,14:30,Turkey: Turkish Cup,Eyupspor,Musspor,81.7,8,10,QZxrF2H5,15968088,1.19,goal,0-2,2026-12-03
+2026-12-03,14:45,United Arab Emirates: UAE League,Al Wahda,Al Wasl,80.7,6,9,bJqJkmdC,15613975,1.26,goal,0-1,2026-12-03
+2026-12-03,18:00,Bahrain: Premier League,Al Ahli Manama,Al Najma,83.6,5,5,pIIZoak4,16013375,1.3,goal,1-0,2026-12-03
+2026-12-03,18:00,Bahrain: Premier League,Al Ittifaq,Sitra,82.9,5,5,vLFRmLKi,16013374,1.38,goal,0-1,2026-12-03
+2026-12-03,19:00,Croatia: HNL,Rijeka,Din. Zagreb,84.8,8,10,W4Nlhbwh,15644239,1.34,goal,1-0,2026-12-03
 2026-12-03,22:00,Netherlands: KNVB Beker,Ajax,Den Bosch,81.0,10,9,4KE3JIzB,15998808,1.12,pending,,
 2026-12-03,22:00,Spain: Copa del Rey,CD Coria,Malaga,80.3,9,8,veh1xqTH,16092716,1.34,pending,,
