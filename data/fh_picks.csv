@@ -364,7 +364,7 @@ date,kickoff_local,league,home,away,probability,home_n,away_n,match_id,superbet_
 2026-12-01,15:00,England: Professional Development League,Huddersfield U21,Fleetwood U21,87.3,5,7,U5xsxRUh,15968036,,goal,1-1,2026-12-01
 2026-12-01,15:00,England: Professional Development League,Hull U21,Sheffield Utd U21,83.5,8,7,xWukz5a5,15968037,,goal,1-0,2026-12-01
 2026-12-01,15:00,Italy: Coppa Italia Primavera,Monza U20,Entella U19,83.9,7,7,df34GW9b,15968047,,no_goal,0-0,2026-12-01
-2026-12-01,16:30,Italy: Coppa Italia Primavera,Genoa U20,Empoli U20,85.3,8,7,Kd4lQHOP,16201361,,pending,,
+2026-12-01,16:30,Italy: Coppa Italia Primavera,Genoa U20,Empoli U20,85.3,8,7,Kd4lQHOP,16201361,,void,,2026-12-03
 2026-12-01,18:35,Kuwait: Premier League,Al Kuwait,Al Salmiya,89.5,8,6,tSWX6Az1,15797822,1.25,goal,1-0,2026-12-01
 2026-12-01,21:45,England: Southern League Premier South,Berkhamsted,Basingstoke,84.0,10,10,IP3ejbX0,16062387,1.22,goal,0-1,2026-12-02
 2026-12-01,21:45,England: National League North,Harborough,Radcliffe,82.8,10,9,QmI5tty2,15686496,,goal,2-0,2026-12-02
@@ -373,8 +373,16 @@ date,kickoff_local,league,home,away,probability,home_n,away_n,match_id,superbet_
 2026-12-02,15:30,Italy: Coppa Italia Primavera,Sampdoria U19,Renate U19,85.3,7,7,Ys9fZSVq,15983343,,no_goal,0-0,2026-12-02
 2026-12-02,17:00,Portugal: Liga Next Gen U23,Estrela U23,Rio Ave U23,85.9,6,6,251w6VVN,15983374,,goal,1-1,2026-12-02
 2026-12-02,21:00,Netherlands: KNVB Beker,Eindhoven FC,Quick Boys,86.2,9,9,z5CeQQme,15817464,1.25,no_goal,0-0,2026-12-02
-2026-12-02,21:45,Scotland: Premiership,Dundee FC,Celtic,85.4,8,10,jkUwTx7e,15983622,1.22,pending,,
-2026-12-02,21:45,Scotland: Premiership,Falkirk,Motherwell,85.2,8,8,OGsoRGy8,15983623,1.34,pending,,
-2026-12-02,21:45,Scotland: Premiership,Kilmarnock,Hibernian,87.2,8,9,Oxq2GKvm,15983625,1.3,pending,,
-2026-12-02,21:45,Scotland: Premiership,Rangers,Dundee Utd,88.1,9,7,W2nAEb9a,15983626,1.16,pending,,
-2026-12-02,21:45,Scotland: Premiership,St Johnstone,St. Mirren,85.2,8,8,x0kICxvC,15983627,1.32,pending,,
+2026-12-02,21:45,Scotland: Premiership,Dundee FC,Celtic,85.4,8,10,jkUwTx7e,15983622,1.22,goal,1-1,2026-12-03
+2026-12-02,21:45,Scotland: Premiership,Falkirk,Motherwell,85.2,8,8,OGsoRGy8,15983623,1.34,no_goal,0-0,2026-12-03
+2026-12-02,21:45,Scotland: Premiership,Kilmarnock,Hibernian,87.2,8,9,Oxq2GKvm,15983625,1.3,no_goal,0-0,2026-12-03
+2026-12-02,21:45,Scotland: Premiership,Rangers,Dundee Utd,88.1,9,7,W2nAEb9a,15983626,1.16,goal,1-0,2026-12-03
+2026-12-02,21:45,Scotland: Premiership,St Johnstone,St. Mirren,85.2,8,8,x0kICxvC,15983627,1.32,goal,0-2,2026-12-03
+2026-12-03,11:00,Myanmar: M League,Ispe FC,Shan Utd,84.8,5,8,UThXZEaN,15691638,,pending,,
+2026-12-03,14:30,Turkey: Turkish Cup,Eyupspor,Musspor,81.7,8,10,QZxrF2H5,15968088,1.19,pending,,
+2026-12-03,14:45,United Arab Emirates: UAE League,Al Wahda,Al Wasl,80.7,6,9,bJqJkmdC,15613975,1.26,pending,,
+2026-12-03,18:00,Bahrain: Premier League,Al Ahli Manama,Al Najma,83.6,5,5,pIIZoak4,16013375,1.3,pending,,
+2026-12-03,18:00,Bahrain: Premier League,Al Ittifaq,Sitra,82.9,5,5,vLFRmLKi,16013374,1.38,pending,,
+2026-12-03,19:00,Croatia: HNL,Rijeka,Din. Zagreb,84.8,8,10,W4Nlhbwh,15644239,1.34,pending,,
+2026-12-03,22:00,Netherlands: KNVB Beker,Ajax,Den Bosch,81.0,10,9,4KE3JIzB,15998808,1.12,pending,,
+2026-12-03,22:00,Spain: Copa del Rey,CD Coria,Malaga,80.3,9,8,veh1xqTH,16092716,1.34,pending,,
