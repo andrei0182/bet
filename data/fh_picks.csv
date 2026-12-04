@@ -369,7 +369,7 @@ date,kickoff_local,league,home,away,probability,home_n,away_n,match_id,superbet_
 2026-12-01,21:45,England: Southern League Premier South,Berkhamsted,Basingstoke,84.0,10,10,IP3ejbX0,16062387,1.22,goal,0-1,2026-12-02
 2026-12-01,21:45,England: National League North,Harborough,Radcliffe,82.8,10,9,QmI5tty2,15686496,,goal,2-0,2026-12-02
 2026-12-02,13:00,Romania: Superliga Women,Gloria Bistrita W,Ol. Cluj W,87.3,7,7,W0yWHgQ1,16076758,,goal,2-0,2026-12-02
-2026-12-02,15:30,Italy: Coppa Italia Primavera,Albinoleffe U20,Pro Vercelli U19,87.2,7,6,t8C2X60d,15983341,,pending,,
+2026-12-02,15:30,Italy: Coppa Italia Primavera,Albinoleffe U20,Pro Vercelli U19,87.2,7,6,t8C2X60d,15983341,,void,,2026-12-04
 2026-12-02,15:30,Italy: Coppa Italia Primavera,Sampdoria U19,Renate U19,85.3,7,7,Ys9fZSVq,15983343,,no_goal,0-0,2026-12-02
 2026-12-02,17:00,Portugal: Liga Next Gen U23,Estrela U23,Rio Ave U23,85.9,6,6,251w6VVN,15983374,,goal,1-1,2026-12-02
 2026-12-02,21:00,Netherlands: KNVB Beker,Eindhoven FC,Quick Boys,86.2,9,9,z5CeQQme,15817464,1.25,no_goal,0-0,2026-12-02
@@ -384,5 +384,15 @@ date,kickoff_local,league,home,away,probability,home_n,away_n,match_id,superbet_
 2026-12-03,18:00,Bahrain: Premier League,Al Ahli Manama,Al Najma,83.6,5,5,pIIZoak4,16013375,1.3,goal,1-0,2026-12-03
 2026-12-03,18:00,Bahrain: Premier League,Al Ittifaq,Sitra,82.9,5,5,vLFRmLKi,16013374,1.38,goal,0-1,2026-12-03
 2026-12-03,19:00,Croatia: HNL,Rijeka,Din. Zagreb,84.8,8,10,W4Nlhbwh,15644239,1.34,goal,1-0,2026-12-03
-2026-12-03,22:00,Netherlands: KNVB Beker,Ajax,Den Bosch,81.0,10,9,4KE3JIzB,15998808,1.12,pending,,
-2026-12-03,22:00,Spain: Copa del Rey,CD Coria,Malaga,80.3,9,8,veh1xqTH,16092716,1.34,pending,,
+2026-12-03,22:00,Netherlands: KNVB Beker,Ajax,Den Bosch,81.0,10,9,4KE3JIzB,15998808,1.12,goal,3-1,2026-12-04
+2026-12-03,22:00,Spain: Copa del Rey,CD Coria,Malaga,80.3,9,8,veh1xqTH,16092716,1.34,no_goal,0-0,2026-12-04
+2026-12-04,17:00,Bahrain: Premier League,Al Riffa,Al Hidd,84.0,9,5,QeKkrHlT,16013818,1.21,pending,,
+2026-12-04,20:00,Norway: Eliteserien,Molde,Viking,89.7,8,10,GprB3LZi,14889079,1.12,pending,,
+2026-12-04,21:00,Netherlands: Eerste Divisie,Helmond,Jong Utrecht,86.1,8,7,0Ccj0Kbl,16014064,1.22,pending,,
+2026-12-04,21:00,Netherlands: Eerste Divisie,Maastricht,Dordrecht,84.7,9,8,fga6dxbD,16014066,1.29,pending,,
+2026-12-04,21:00,Netherlands: Eerste Divisie,Oss,Almere City,85.7,9,9,IVxOEJDs,16014068,1.21,pending,,
+2026-12-04,21:00,Belgium: Second Amateur Division Group VFV A,Oudenaarde,Torhout,84.3,8,8,KlrXqjn1,16226421,,pending,,
+2026-12-04,21:00,England: Premier League Cup,Southampton U21,Bolton U21,86.0,8,6,zqZrwk16,16014105,1.12,pending,,
+2026-12-04,21:00,Netherlands: Eredivisie,Telstar,Groningen,84.1,8,8,nV0g660B,14873589,1.27,pending,,
+2026-12-04,21:30,Wales: Cymru South,Newport City,Cardiff Draconians,83.4,8,8,ABlUKoSk,16014167,1.19,pending,,
+2026-12-04,21:45,Wales: Cymru South,Caerphilly,Pure Swansea,85.0,8,6,vTcbQ74S,16014191,1.18,pending,,
