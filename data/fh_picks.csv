@@ -396,13 +396,13 @@ date,kickoff_local,league,home,away,probability,home_n,away_n,match_id,superbet_
 2026-12-04,21:00,Netherlands: Eredivisie,Telstar,Groningen,84.1,8,8,nV0g660B,14873589,1.27,goal,0-1,2026-12-04
 2026-12-04,21:30,Wales: Cymru South,Newport City,Cardiff Draconians,83.4,8,8,ABlUKoSk,16014167,1.19,goal,1-2,2026-12-04
 2026-12-04,21:45,Wales: Cymru South,Caerphilly,Pure Swansea,85.0,8,6,vTcbQ74S,16014191,1.18,goal,1-1,2026-12-05
-2026-12-05,16:00,Netherlands: Tweede Divisie,Jong Sparta Rotterdam,Kloetinge,88.0,7,8,GdNX4fBG,16030277,1.1,pending,,
-2026-12-05,16:00,Wales: Cymru South,Ynyshir Albions,Afan Lido,86.0,6,7,82Y6HXxe,16030262,1.21,pending,,
-2026-12-05,16:20,Kuwait: Premier League,Al Shabab,Al Kuwait,85.9,7,9,boC5L9kf,16031019,1.16,pending,,
-2026-12-05,17:00,England: Southern League Premier Central,Bury Town,Anstey Nomads,85.1,10,10,KbJkBfmp,16030589,1.25,pending,,
-2026-12-05,17:00,England: Southern League Premier South,Evesham,Poole,89.3,10,10,tSMSOnE6,16030606,1.28,pending,,
-2026-12-05,17:00,England: Southern League Premier South,Hanworth,Malvern Town,88.4,10,10,Kbw2QakB,16030610,1.18,pending,,
-2026-12-05,17:00,England: Southern League Premier Central,Leighton Town,Leamington,86.8,10,10,E1MMdGkl,16030593,1.24,pending,,
-2026-12-05,17:00,Portugal: Campeonato Nacional U19,Mafra U19,Santa Clara U19,85.4,7,6,xAvlFZ7d,16030561,,pending,,
-2026-12-05,17:00,England: NPL Premier Division,Quorn,Warrington Rylands,86.7,10,10,tMieggUr,16030583,,pending,,
-2026-12-05,17:00,England: Southern League Premier South,Sholing,Basingstoke,88.4,10,10,UiFRtLZi,16030612,1.27,pending,,
+2026-12-05,16:00,Netherlands: Tweede Divisie,Jong Sparta Rotterdam,Kloetinge,88.0,7,8,GdNX4fBG,16030277,1.1,no_goal,0-0,2026-12-05
+2026-12-05,16:00,Wales: Cymru South,Ynyshir Albions,Afan Lido,86.0,6,7,82Y6HXxe,16030262,1.21,goal,1-0,2026-12-05
+2026-12-05,16:20,Kuwait: Premier League,Al Shabab,Al Kuwait,85.9,7,9,boC5L9kf,16031019,1.16,no_goal,0-0,2026-12-05
+2026-12-05,17:00,England: Southern League Premier Central,Bury Town,Anstey Nomads,85.1,10,10,KbJkBfmp,16030589,1.25,goal,1-0,2026-12-05
+2026-12-05,17:00,England: Southern League Premier South,Evesham,Poole,89.3,10,10,tSMSOnE6,16030606,1.28,goal,0-1,2026-12-05
+2026-12-05,17:00,England: Southern League Premier South,Hanworth,Malvern Town,88.4,10,10,Kbw2QakB,16030610,1.18,goal,1-0,2026-12-05
+2026-12-05,17:00,England: Southern League Premier Central,Leighton Town,Leamington,86.8,10,10,E1MMdGkl,16030593,1.24,goal,0-1,2026-12-05
+2026-12-05,17:00,Portugal: Campeonato Nacional U19,Mafra U19,Santa Clara U19,85.4,7,6,xAvlFZ7d,16030561,,goal,0-2,2026-12-05
+2026-12-05,17:00,England: NPL Premier Division,Quorn,Warrington Rylands,86.7,10,10,tMieggUr,16030583,,goal,2-1,2026-12-05
+2026-12-05,17:00,England: Southern League Premier South,Sholing,Basingstoke,88.4,10,10,UiFRtLZi,16030612,1.27,goal,4-0,2026-12-05
