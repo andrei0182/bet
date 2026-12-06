@@ -406,13 +406,13 @@ date,kickoff_local,league,home,away,probability,home_n,away_n,match_id,superbet_
 2026-12-05,17:00,Portugal: Campeonato Nacional U19,Mafra U19,Santa Clara U19,85.4,7,6,xAvlFZ7d,16030561,,goal,0-2,2026-12-05
 2026-12-05,17:00,England: NPL Premier Division,Quorn,Warrington Rylands,86.7,10,10,tMieggUr,16030583,,goal,2-1,2026-12-05
 2026-12-05,17:00,England: Southern League Premier South,Sholing,Basingstoke,88.4,10,10,UiFRtLZi,16030612,1.27,goal,4-0,2026-12-05
-2026-12-06,15:00,Malta: Challenge League,Vittoriosa,Zurrieq,86.5,7,7,ddboULBa,16047009,,pending,,
-2026-12-06,17:00,Luxembourg: BGL Ligue,Differdange,UNA Strassen,87.9,6,7,6o6iD0gU,16047332,,pending,,
-2026-12-06,17:00,Luxembourg: BGL Ligue,Ettelbruck,Rumelange,87.0,6,7,Sfq9Vs9b,16047334,,pending,,
-2026-12-06,17:00,Luxembourg: BGL Ligue,Hostert,Racing Luxembourg,88.4,7,7,rojPRa8N,16047336,,pending,,
-2026-12-06,17:00,Luxembourg: BGL Ligue,Jeunesse Esch,Walferdange,91.5,6,6,Is1TI4Ph,16047329,,pending,,
-2026-12-06,17:00,Luxembourg: BGL Ligue,Kaerjeng,Wiltz,89.4,7,7,zLnHTLwB,16047335,,pending,,
-2026-12-06,17:00,Luxembourg: BGL Ligue,Victoria Rosport,Bissen,91.4,7,6,bL2qFMOH,16047331,,pending,,
-2026-12-06,17:45,Netherlands: Eerste Divisie,NAC Breda,FC Volendam,85.7,10,8,jHdo9FsJ,16047628,1.15,pending,,
-2026-12-06,18:00,Norway: OBOS-ligaen,Kongsvinger,Stabaek,87.4,6,7,vFlCVBhm,16186575,1.14,pending,,
-2026-12-06,18:35,Kuwait: Premier League,Al Fahaheel,Al Salmiya,86.7,8,7,4rFDJmK6,16047816,1.36,pending,,
+2026-12-06,15:00,Malta: Challenge League,Vittoriosa,Zurrieq,86.5,7,7,ddboULBa,16047009,,no_goal,0-0,2026-12-06
+2026-12-06,17:00,Luxembourg: BGL Ligue,Differdange,UNA Strassen,87.9,6,7,6o6iD0gU,16047332,,goal,1-0,2026-12-06
+2026-12-06,17:00,Luxembourg: BGL Ligue,Ettelbruck,Rumelange,87.0,6,7,Sfq9Vs9b,16047334,,goal,2-0,2026-12-06
+2026-12-06,17:00,Luxembourg: BGL Ligue,Hostert,Racing Luxembourg,88.4,7,7,rojPRa8N,16047336,,goal,1-3,2026-12-06
+2026-12-06,17:00,Luxembourg: BGL Ligue,Jeunesse Esch,Walferdange,91.5,6,6,Is1TI4Ph,16047329,,goal,1-1,2026-12-06
+2026-12-06,17:00,Luxembourg: BGL Ligue,Kaerjeng,Wiltz,89.4,7,7,zLnHTLwB,16047335,,goal,3-0,2026-12-06
+2026-12-06,17:00,Luxembourg: BGL Ligue,Victoria Rosport,Bissen,91.4,7,6,bL2qFMOH,16047331,,goal,1-2,2026-12-06
+2026-12-06,17:45,Netherlands: Eerste Divisie,NAC Breda,FC Volendam,85.7,10,8,jHdo9FsJ,16047628,1.15,no_goal,0-0,2026-12-06
+2026-12-06,18:00,Norway: OBOS-ligaen,Kongsvinger,Stabaek,87.4,6,7,vFlCVBhm,16186575,1.14,no_goal,0-0,2026-12-06
+2026-12-06,18:35,Kuwait: Premier League,Al Fahaheel,Al Salmiya,86.7,8,7,4rFDJmK6,16047816,1.36,goal,0-1,2026-12-06
