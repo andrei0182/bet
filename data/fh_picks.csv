@@ -426,12 +426,12 @@ date,kickoff_local,league,home,away,probability,home_n,away_n,match_id,superbet_
 2026-12-07,21:00,Netherlands: Eerste Divisie,Jong AZ,Oss,84.7,8,10,lddEkUpT,16210524,1.21,no_goal,0-0,2026-12-07
 2026-12-07,21:00,Netherlands: Eerste Divisie,Jong Utrecht,Almere City,81.6,8,10,ptcqp88j,16213924,1.18,goal,1-1,2026-12-07
 2026-12-07,22:00,Scotland: Premiership,Hibernian,Rangers,80.5,10,10,tGUkRyg5,16063401,1.28,goal,0-1,2026-12-08
-2026-12-08,13:00,Portugal: Liga Next Gen U23,Moreirense U23,SC Farense U23,83.8,6,6,p2SuJxR9,16077483,,pending,,
-2026-12-08,17:00,Europe: UEFA Youth League,Bayern U19,Slavia Prague U19,85.2,10,10,dMPGvdwJ,15674721,1.12,pending,,
-2026-12-08,20:00,Denmark: A-Liga Women,Aarhus W,Odense Q W,84.0,7,7,GbjLkfTj,16077614,,pending,,
-2026-12-08,21:00,England: Premier League Cup,Bolton U21,Blackburn U21,86.1,6,5,0tXU5vyA,16077664,1.15,pending,,
-2026-12-08,21:00,England: EFL Trophy,MK Dons,Chelsea U21,85.3,10,5,AVYrV284,16139981,1.18,pending,,
-2026-12-08,21:00,England: EFL Trophy,Oxford Utd,Brentford U21,83.0,10,8,4Eav24vI,16139982,1.15,pending,,
+2026-12-08,13:00,Portugal: Liga Next Gen U23,Moreirense U23,SC Farense U23,83.8,6,6,p2SuJxR9,16077483,,goal,0-1,2026-12-08
+2026-12-08,17:00,Europe: UEFA Youth League,Bayern U19,Slavia Prague U19,85.2,10,10,dMPGvdwJ,15674721,1.12,goal,0-1,2026-12-08
+2026-12-08,20:00,Denmark: A-Liga Women,Aarhus W,Odense Q W,84.0,7,7,GbjLkfTj,16077614,,goal,1-0,2026-12-08
+2026-12-08,21:00,England: Premier League Cup,Bolton U21,Blackburn U21,86.1,6,5,0tXU5vyA,16077664,1.15,goal,3-1,2026-12-08
+2026-12-08,21:00,England: EFL Trophy,MK Dons,Chelsea U21,85.3,10,5,AVYrV284,16139981,1.18,goal,3-1,2026-12-08
+2026-12-08,21:00,England: EFL Trophy,Oxford Utd,Brentford U21,83.0,10,8,4Eav24vI,16139982,1.15,goal,4-1,2026-12-08
 2026-12-08,21:45,England: National League North,Brackley Town,AFC Telford,83.4,10,10,YVUzGepB,16077710,1.33,pending,,
 2026-12-08,21:45,England: Southern League Premier Central,Leiston,Halesowen,83.9,10,10,lYLbjVZp,16186849,1.24,pending,,
 2026-12-08,21:45,England: Southern League Premier South,Sholing,Uxbridge,86.1,10,10,x4qGFE0C,16186851,1.25,pending,,
