@@ -432,7 +432,13 @@ date,kickoff_local,league,home,away,probability,home_n,away_n,match_id,superbet_
 2026-12-08,21:00,England: Premier League Cup,Bolton U21,Blackburn U21,86.1,6,5,0tXU5vyA,16077664,1.15,goal,3-1,2026-12-08
 2026-12-08,21:00,England: EFL Trophy,MK Dons,Chelsea U21,85.3,10,5,AVYrV284,16139981,1.18,goal,3-1,2026-12-08
 2026-12-08,21:00,England: EFL Trophy,Oxford Utd,Brentford U21,83.0,10,8,4Eav24vI,16139982,1.15,goal,4-1,2026-12-08
-2026-12-08,21:45,England: National League North,Brackley Town,AFC Telford,83.4,10,10,YVUzGepB,16077710,1.33,pending,,
-2026-12-08,21:45,England: Southern League Premier Central,Leiston,Halesowen,83.9,10,10,lYLbjVZp,16186849,1.24,pending,,
-2026-12-08,21:45,England: Southern League Premier South,Sholing,Uxbridge,86.1,10,10,x4qGFE0C,16186851,1.25,pending,,
-2026-12-08,21:45,England: National League North,South Shields,Scarborough,85.0,10,10,rcSFSYTG,16077733,1.21,pending,,
+2026-12-08,21:45,England: National League North,Brackley Town,AFC Telford,83.4,10,10,YVUzGepB,16077710,1.33,goal,2-1,2026-12-09
+2026-12-08,21:45,England: Southern League Premier Central,Leiston,Halesowen,83.9,10,10,lYLbjVZp,16186849,1.24,goal,3-1,2026-12-09
+2026-12-08,21:45,England: Southern League Premier South,Sholing,Uxbridge,86.1,10,10,x4qGFE0C,16186851,1.25,goal,1-1,2026-12-09
+2026-12-08,21:45,England: National League North,South Shields,Scarborough,85.0,10,10,rcSFSYTG,16077733,1.21,goal,0-1,2026-12-09
+2026-12-09,14:00,Romania: Superliga Women,FC Rapid Bucuresti W,Univ. Craiova W,83.1,6,6,b7THucI8,16093460,,pending,,
+2026-12-09,17:00,Portugal: Liga Next Gen U23,Rio Ave U23,Maritimo U23,87.3,6,6,feKR9Ymd,16093552,,pending,,
+2026-12-09,21:00,Luxembourg: BGL Ligue,Bissen,Differdange,91.5,7,7,8lP32quC,16215653,,pending,,
+2026-12-09,21:00,England: Premier League Cup,Huddersfield U21,Birmingham U21,80.8,5,8,Gbbl6mVh,16063384,1.2,pending,,
+2026-12-09,21:00,England: EFL Trophy,Plymouth,Peterborough,82.1,10,10,nVIGq2Nc,16126912,1.24,pending,,
+2026-12-09,21:45,England: National League,Scunthorpe,AFC Fylde,82.7,10,10,Yg9FVfi3,16089488,1.17,pending,,
