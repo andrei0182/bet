@@ -484,13 +484,13 @@ date,kickoff_local,league,home,away,probability,home_n,away_n,match_id,superbet_
 2026-12-14,21:00,Netherlands: Eerste Divisie,FC Emmen,Helmond,85.3,10,9,ddIIoLqe,16274602,1.21,goal,0-1,2026-12-14
 2026-12-14,21:00,Netherlands: Eerste Divisie,FC Volendam,Eindhoven FC,82.2,9,10,U9GQqaE7,16274603,1.18,goal,1-0,2026-12-14
 2026-12-14,21:00,England: Premier League 2,Leeds U21,Brentford U21,84.9,8,9,SnucVX7C,16173929,,goal,2-1,2026-12-14
-2026-12-15,15:00,England: Professional Development League,Fleetwood U21,Sheffield Utd U21,84.7,7,6,tpGTFzEj,16190080,,pending,,
-2026-12-15,15:00,England: Professional Development League,Huddersfield U21,Bolton U21,92.0,5,6,Iq01UZSq,16190081,,pending,,
-2026-12-15,15:00,England: Professional Development League,Millwall U21,Charlton U21,90.3,6,7,jcb9SDcd,16190082,,pending,,
-2026-12-15,16:00,Portugal: Liga Next Gen U23,Benfica U23,Portimonense U23,88.3,5,6,tjFTYuNO,16190095,,pending,,
-2026-12-15,17:00,Portugal: Liga Next Gen U23,Estrela U23,Gil Vicente U23,85.7,6,6,rgYuOO86,16190105,,pending,,
-2026-12-15,17:00,Portugal: Liga Next Gen U23,Maritimo U23,Estoril U23,87.1,6,5,xdVXPpvf,16190101,,pending,,
-2026-12-15,21:00,Europe: Premier League International Cup,Aston Villa U21,Dortmund II,82.4,5,8,4hURUA6j,16389928,1.16,pending,,
+2026-12-15,15:00,England: Professional Development League,Fleetwood U21,Sheffield Utd U21,84.7,7,6,tpGTFzEj,16190080,,goal,1-0,2026-12-15
+2026-12-15,15:00,England: Professional Development League,Huddersfield U21,Bolton U21,92.0,5,6,Iq01UZSq,16190081,,goal,0-1,2026-12-15
+2026-12-15,15:00,England: Professional Development League,Millwall U21,Charlton U21,90.3,6,7,jcb9SDcd,16190082,,goal,2-2,2026-12-15
+2026-12-15,16:00,Portugal: Liga Next Gen U23,Benfica U23,Portimonense U23,88.3,5,6,tjFTYuNO,16190095,,goal,2-1,2026-12-15
+2026-12-15,17:00,Portugal: Liga Next Gen U23,Estrela U23,Gil Vicente U23,85.7,6,6,rgYuOO86,16190105,,goal,1-1,2026-12-15
+2026-12-15,17:00,Portugal: Liga Next Gen U23,Maritimo U23,Estoril U23,87.1,6,5,xdVXPpvf,16190101,,goal,0-3,2026-12-15
+2026-12-15,21:00,Europe: Premier League International Cup,Aston Villa U21,Dortmund II,82.4,5,8,4hURUA6j,16389928,1.16,goal,1-0,2026-12-15
 2026-12-15,21:45,England: Southern League Premier Central,Stourbridge,Anstey Nomads,83.0,10,10,ERqcbajC,16130900,1.24,pending,,
 2026-12-15,22:00,England: EFL Cup,Manchester City,Bradford City,82.6,10,10,Cb9sC84T,15687756,1.14,pending,,
 2026-12-15,22:00,Spain: Copa del Rey,Zaragoza,Barcelona,82.0,10,10,CpKK1jqK,16263537,1.11,pending,,
