@@ -491,6 +491,16 @@ date,kickoff_local,league,home,away,probability,home_n,away_n,match_id,superbet_
 2026-12-15,17:00,Portugal: Liga Next Gen U23,Estrela U23,Gil Vicente U23,85.7,6,6,rgYuOO86,16190105,,goal,1-1,2026-12-15
 2026-12-15,17:00,Portugal: Liga Next Gen U23,Maritimo U23,Estoril U23,87.1,6,5,xdVXPpvf,16190101,,goal,0-3,2026-12-15
 2026-12-15,21:00,Europe: Premier League International Cup,Aston Villa U21,Dortmund II,82.4,5,8,4hURUA6j,16389928,1.16,goal,1-0,2026-12-15
-2026-12-15,21:45,England: Southern League Premier Central,Stourbridge,Anstey Nomads,83.0,10,10,ERqcbajC,16130900,1.24,pending,,
-2026-12-15,22:00,England: EFL Cup,Manchester City,Bradford City,82.6,10,10,Cb9sC84T,15687756,1.14,pending,,
-2026-12-15,22:00,Spain: Copa del Rey,Zaragoza,Barcelona,82.0,10,10,CpKK1jqK,16263537,1.11,pending,,
+2026-12-15,21:45,England: Southern League Premier Central,Stourbridge,Anstey Nomads,83.0,10,10,ERqcbajC,16130900,1.24,goal,1-1,2026-12-16
+2026-12-15,22:00,England: EFL Cup,Manchester City,Bradford City,82.6,10,10,Cb9sC84T,15687756,1.14,goal,2-0,2026-12-16
+2026-12-15,22:00,Spain: Copa del Rey,Zaragoza,Barcelona,82.0,10,10,CpKK1jqK,16263537,1.11,goal,0-3,2026-12-16
+2026-12-16,19:45,Netherlands: KNVB Beker,GVVV,Feyenoord,81.9,9,10,fihqWeKG,16143286,1.12,pending,,
+2026-12-16,21:00,Belgium: Challenger Pro League,Beerschot VA,Club Brugge KV U23,80.9,8,6,M3mhXNX0,16065991,1.18,pending,,
+2026-12-16,21:00,England: Women's League Cup,Burnley W,Liverpool W,80.8,9,10,MgCbL5Mb,16206599,,pending,,
+2026-12-16,21:00,Europe: Premier League International Cup,Nottingham U21,Real Sociedad B,83.8,10,9,4CKLjhT9,16206609,1.17,pending,,
+2026-12-16,21:00,England: Women's League Cup,Southampton W,Brighton W,82.6,5,10,tYiJpMkA,16206603,,pending,,
+2026-12-16,21:00,Europe: Premier League International Cup,Tottenham U21,AC Milan U23,80.9,5,10,WbMDhEbc,16206608,1.18,pending,,
+2026-12-16,21:45,Northern Ireland: Irish League Cup,Coleraine,Carrick Rangers,81.8,9,10,CraUaXcs,16156800,1.22,pending,,
+2026-12-16,22:00,England: EFL Cup,Liverpool,Bournemouth,80.9,10,10,zymaUkKc,15687754,1.28,pending,,
+2026-12-16,22:00,Netherlands: KNVB Beker,PSV,Vitesse,81.1,10,9,EDjTZwLi,15862347,1.13,pending,,
+2026-12-16,22:00,Europe: UEFA Champions League Women,Servette Geneve FC W,Paris FC W,81.1,7,9,KvgMlQt3,16145076,1.19,pending,,
