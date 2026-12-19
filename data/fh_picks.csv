@@ -516,13 +516,13 @@ date,kickoff_local,league,home,away,probability,home_n,away_n,match_id,superbet_
 2026-12-18,21:30,Wales: Cymru South,Llanelli,Llantwit Major,85.9,6,6,hCoYK6qm,16239622,1.19,goal,0-1,2026-12-19
 2026-12-18,21:30,Wales: Cymru South,Newport City,Caerphilly,88.7,7,7,0xktJpEa,16239623,1.19,goal,1-1,2026-12-19
 2026-12-18,21:45,England: NPL Premier Division,Avro,Warrington Rylands,87.3,10,10,pUUJIUEi,16179044,,goal,1-1,2026-12-19
-2026-12-19,11:00,Myanmar: M League,Ayeyawady,Sagaing Utd,84.2,6,6,Ys9PDUsS,16255290,,pending,,
-2026-12-19,14:00,Turkey: 2. Lig White Group,Aliaga,Hatayspor,86.0,10,9,6HnpCAzg,16192917,,pending,,
-2026-12-19,15:30,Netherlands: Tweede Divisie,Rijnsburgse Boys,Spakenburg,87.1,7,6,fNGUimGU,16418115,1.16,pending,,
-2026-12-19,16:00,England: Premier League 2,Brentford U21,Crystal Palace U21,84.3,9,5,IDu9TWgM,16179187,,pending,,
-2026-12-19,17:00,England: NPL Premier Division,Bury,Whitby,84.8,10,8,OvWZEnEG,16179100,,pending,,
-2026-12-19,17:00,Scotland: Premiership,Dundee Utd,Kilmarnock,84.7,8,9,tE5AjhMG,16255666,1.23,pending,,
-2026-12-19,17:00,England: Southern League Premier South,Frome,Basingstoke,85.1,7,10,WCFb06Ws,16130971,1.25,pending,,
-2026-12-19,17:00,England: Southern League Premier South,Hanworth,Uxbridge,85.3,10,10,KGKMf20J,16130990,1.26,pending,,
-2026-12-19,17:00,England: Southern League Premier Central,Hitchin,Leamington,84.1,10,10,bm3sRI0d,16130873,1.25,pending,,
-2026-12-19,17:30,Netherlands: Eerste Divisie,Venlo,Jong Utrecht,85.7,9,8,AsNjs0g2,16034712,1.16,pending,,
+2026-12-19,11:00,Myanmar: M League,Ayeyawady,Sagaing Utd,84.2,6,6,Ys9PDUsS,16255290,,goal,0-1,2026-12-19
+2026-12-19,14:00,Turkey: 2. Lig White Group,Aliaga,Hatayspor,86.0,10,9,6HnpCAzg,16192917,,goal,2-0,2026-12-19
+2026-12-19,15:30,Netherlands: Tweede Divisie,Rijnsburgse Boys,Spakenburg,87.1,7,6,fNGUimGU,16418115,1.16,goal,0-1,2026-12-19
+2026-12-19,16:00,England: Premier League 2,Brentford U21,Crystal Palace U21,84.3,9,5,IDu9TWgM,16179187,,goal,1-1,2026-12-19
+2026-12-19,17:00,England: NPL Premier Division,Bury,Whitby,84.8,10,8,OvWZEnEG,16179100,,no_goal,0-0,2026-12-19
+2026-12-19,17:00,Scotland: Premiership,Dundee Utd,Kilmarnock,84.7,8,9,tE5AjhMG,16255666,1.23,no_goal,0-0,2026-12-19
+2026-12-19,17:00,England: Southern League Premier South,Frome,Basingstoke,85.1,7,10,WCFb06Ws,16130971,1.25,goal,1-1,2026-12-19
+2026-12-19,17:00,England: Southern League Premier South,Hanworth,Uxbridge,85.3,10,10,KGKMf20J,16130990,1.26,goal,0-1,2026-12-19
+2026-12-19,17:00,England: Southern League Premier Central,Hitchin,Leamington,84.1,10,10,bm3sRI0d,16130873,1.25,no_goal,0-0,2026-12-19
+2026-12-19,17:30,Netherlands: Eerste Divisie,Venlo,Jong Utrecht,85.7,9,8,AsNjs0g2,16034712,1.16,goal,1-0,2026-12-19
