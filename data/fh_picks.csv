@@ -544,8 +544,8 @@ date,kickoff_local,league,home,away,probability,home_n,away_n,match_id,superbet_
 2026-12-21,19:00,Germany: Bundesliga Women,Wolfsburg W,Union Berlin W,80.3,8,5,f9aw7Q5t,16163300,1.13,goal,1-0,2026-12-21
 2026-12-21,21:00,England: Premier League 2,Birmingham U21,Reading U21,80.3,8,7,SnRvOAHq,16179184,,goal,0-1,2026-12-21
 2026-12-21,21:00,England: Premier League 2,Leicester U21,Chelsea U21,88.2,10,5,S6HYqhv3,16179194,,goal,1-0,2026-12-21
-2026-12-21,21:00,England: Premier League 2,Newcastle Utd U21,Bournemouth U21,83.9,10,7,zXKtrW8F,16179189,,pending,,
-2026-12-21,21:00,England: Premier League 2,Sunderland U21,Fulham U21,86.2,6,7,SvwltAwS,16179191,,pending,,
+2026-12-21,21:00,England: Premier League 2,Newcastle Utd U21,Bournemouth U21,83.9,10,7,zXKtrW8F,16179189,,void,,2026-12-23
+2026-12-21,21:00,England: Premier League 2,Sunderland U21,Fulham U21,86.2,6,7,SvwltAwS,16179191,,void,,2026-12-23
 2026-12-22,13:00,Portugal: Liga Next Gen U23,Braga U23,Estrela U23,83.1,6,6,4ShoiNxg,16192491,,no_goal,0-0,2026-12-22
 2026-12-22,15:00,England: Professional Development League,Hull U21,Huddersfield U21,86.6,7,6,8GwssDCk,16179203,,goal,0-2,2026-12-22
 2026-12-22,17:00,Portugal: Liga Next Gen U23,Famalicao U23,Academico Viseu U23,83.7,6,6,xEC8oJ6U,16192455,,no_goal,0-0,2026-12-22
@@ -556,10 +556,10 @@ date,kickoff_local,league,home,away,probability,home_n,away_n,match_id,superbet_
 2026-12-22,21:00,England: EFL Trophy,Luton,Crystal Palace U21,84.6,10,6,ABrk9Loo,16139980,1.11,goal,2-0,2026-12-22
 2026-12-22,21:00,England: Premier League Cup,West Ham U21,Millwall U21,83.2,10,7,z3PxaWNP,16163639,1.18,goal,1-0,2026-12-22
 2026-12-22,21:45,England: Southern League Premier South,Taunton,Frome,82.8,7,8,hYEQVo87,16245623,1.19,goal,2-1,2026-12-23
-2026-12-23,12:00,Turkey: Super Lig Women,1207 Antalyaspor W,Yuksekova W,82.0,8,7,6cbmno1U,16162439,,pending,,
-2026-12-23,12:00,Turkey: Super Lig Women,Fomget GSK W,Bakirkoy W,83.3,8,7,M9Yd6lnn,16162638,,pending,,
-2026-12-23,12:00,Turkey: Super Lig Women,Trabzonspor W,Kayseri Kadin W,81.9,8,6,j7iXkT15,16164756,,pending,,
-2026-12-23,14:00,Turkey: Turkish Cup,Sivasspor,Samsunspor,81.7,9,9,l2oDph9L,16263520,1.12,pending,,
-2026-12-23,17:35,United Arab Emirates: UAE League,Ajman,Al Wasl,82.3,9,9,WtRFPgwq,15956257,1.19,pending,,
-2026-12-23,18:00,Saudi Arabia: Super Cup,Al Ahli SC,Al Nassr,80.6,10,10,ljgU7wOM,16514891,1.25,pending,,
+2026-12-23,12:00,Turkey: Super Lig Women,1207 Antalyaspor W,Yuksekova W,82.0,8,7,6cbmno1U,16162439,,goal,0-1,2026-12-23
+2026-12-23,12:00,Turkey: Super Lig Women,Fomget GSK W,Bakirkoy W,83.3,8,7,M9Yd6lnn,16162638,,goal,3-0,2026-12-23
+2026-12-23,12:00,Turkey: Super Lig Women,Trabzonspor W,Kayseri Kadin W,81.9,8,6,j7iXkT15,16164756,,no_goal,0-0,2026-12-23
+2026-12-23,14:00,Turkey: Turkish Cup,Sivasspor,Samsunspor,81.7,9,9,l2oDph9L,16263520,1.12,no_goal,0-0,2026-12-23
+2026-12-23,17:35,United Arab Emirates: UAE League,Ajman,Al Wasl,82.3,9,9,WtRFPgwq,15956257,1.19,goal,1-0,2026-12-23
+2026-12-23,18:00,Saudi Arabia: Super Cup,Al Ahli SC,Al Nassr,80.6,10,10,ljgU7wOM,16514891,1.25,goal,0-1,2026-12-23
 2026-12-23,21:45,Scotland: League One,Alloa,East Fife,83.5,10,9,zkpACpKU,16143629,1.36,pending,,
