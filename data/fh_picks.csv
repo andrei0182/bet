@@ -563,7 +563,7 @@ date,kickoff_local,league,home,away,probability,home_n,away_n,match_id,superbet_
 2026-12-23,17:35,United Arab Emirates: UAE League,Ajman,Al Wasl,82.3,9,9,WtRFPgwq,15956257,1.19,goal,1-0,2026-12-23
 2026-12-23,18:00,Saudi Arabia: Super Cup,Al Ahli SC,Al Nassr,80.6,10,10,ljgU7wOM,16514891,1.25,goal,0-1,2026-12-23
 2026-12-23,21:45,Scotland: League One,Alloa,East Fife,83.5,10,9,zkpACpKU,16143629,1.36,goal,0-1,2026-12-24
-2026-12-24,12:00,Turkey: Turkish Cup,Gaziantep,Balikesirspor,80.3,9,10,vylYXEPF,16263514,1.15,pending,,
-2026-12-24,14:50,United Arab Emirates: UAE League,Al Nasr,Khorfakkan,80.9,5,5,GdVj9Yh2,15925821,1.23,pending,,
-2026-12-24,14:50,United Arab Emirates: Pro League U23,Al Wasl U23,Ajman U23,84.9,5,5,hbxE8np1,16179349,,pending,,
-2026-12-24,14:50,United Arab Emirates: Pro League U23,Bani Yas U23,Ittihad Kalba U23,88.1,5,5,UmwsfmV7,16179350,,pending,,
+2026-12-24,12:00,Turkey: Turkish Cup,Gaziantep,Balikesirspor,80.3,9,10,vylYXEPF,16263514,1.15,goal,3-0,2026-12-24
+2026-12-24,14:50,United Arab Emirates: UAE League,Al Nasr,Khorfakkan,80.9,5,5,GdVj9Yh2,15925821,1.23,goal,1-1,2026-12-24
+2026-12-24,14:50,United Arab Emirates: Pro League U23,Al Wasl U23,Ajman U23,84.9,5,5,hbxE8np1,16179349,,no_goal,0-0,2026-12-24
+2026-12-24,14:50,United Arab Emirates: Pro League U23,Bani Yas U23,Ittihad Kalba U23,88.1,5,5,UmwsfmV7,16179350,,goal,0-2,2026-12-24
