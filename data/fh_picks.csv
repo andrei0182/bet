@@ -567,7 +567,7 @@ date,kickoff_local,league,home,away,probability,home_n,away_n,match_id,superbet_
 2026-12-24,14:50,United Arab Emirates: UAE League,Al Nasr,Khorfakkan,80.9,5,5,GdVj9Yh2,15925821,1.23,goal,1-1,2026-12-24
 2026-12-24,14:50,United Arab Emirates: Pro League U23,Al Wasl U23,Ajman U23,84.9,5,5,hbxE8np1,16179349,,no_goal,0-0,2026-12-24
 2026-12-24,14:50,United Arab Emirates: Pro League U23,Bani Yas U23,Ittihad Kalba U23,88.1,5,5,UmwsfmV7,16179350,,goal,0-2,2026-12-24
-2026-12-25,11:00,Myanmar: M League,Ayeyawady,Shan Utd,89.0,6,10,SvVT9Ltf,16522404,,pending,,
-2026-12-25,14:50,United Arab Emirates: Pro League U23,Al Ain U23,Al Sharjah U23,85.3,5,5,pYY5A8Fl,16179355,,pending,,
-2026-12-25,14:50,United Arab Emirates: Pro League U23,Khorfakkan U23,Al Nasr U23,85.8,5,5,lAyRcVVr,16179359,,pending,,
-2026-12-25,17:00,Bahrain: Premier League,Manama Club,Al Najma,85.5,5,5,lWYRPEX8,16118551,1.24,pending,,
+2026-12-25,11:00,Myanmar: M League,Ayeyawady,Shan Utd,89.0,6,10,SvVT9Ltf,16522404,,no_goal,0-0,2026-12-25
+2026-12-25,14:50,United Arab Emirates: Pro League U23,Al Ain U23,Al Sharjah U23,85.3,5,5,pYY5A8Fl,16179355,,goal,1-0,2026-12-25
+2026-12-25,14:50,United Arab Emirates: Pro League U23,Khorfakkan U23,Al Nasr U23,85.8,5,5,lAyRcVVr,16179359,,no_goal,0-0,2026-12-25
+2026-12-25,17:00,Bahrain: Premier League,Manama Club,Al Najma,85.5,5,5,lWYRPEX8,16118551,1.24,goal,3-1,2026-12-25
