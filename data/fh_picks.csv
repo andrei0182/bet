@@ -581,7 +581,7 @@ date,kickoff_local,league,home,away,probability,home_n,away_n,match_id,superbet_
 2026-12-26,17:00,England: Southern League Premier South,Malvern Town,Evesham,88.8,9,10,40QdM8Ab,16133672,1.25,goal,1-0,2026-12-26
 2026-12-26,17:00,England: NPL Premier Division,Warrington Rylands,Warrington,86.0,10,9,tIH7YXA6,16179043,,no_goal,0-0,2026-12-26
 2026-12-26,17:00,England: NPL Premier Division,Whitby,Redcar Athletic,86.7,8,9,nFKFWBuJ,16179099,,no_goal,0-0,2026-12-26
-2026-12-27,16:00,Wales: Cymru South,Caerphilly,Trethomas Bluebirds,85.7,7,6,OCJvyJZp,16165128,1.19,pending,,
-2026-12-27,16:00,England: Premier League,Coventry,Chelsea,82.4,8,8,8lNUAUy9,15212934,1.28,pending,,
-2026-12-27,18:30,England: Premier League,Manchester Utd,Nottingham,86.8,10,8,hdJHLojR,15212946,1.28,pending,,
-2026-12-27,21:00,England: Premier League,Crystal Palace,Arsenal,84.9,10,10,GEQx986L,15212949,1.29,pending,,
+2026-12-27,16:00,Wales: Cymru South,Caerphilly,Trethomas Bluebirds,85.7,7,6,OCJvyJZp,16165128,1.19,goal,1-0,2026-12-27
+2026-12-27,16:00,England: Premier League,Coventry,Chelsea,82.4,8,8,8lNUAUy9,15212934,1.28,goal,0-1,2026-12-27
+2026-12-27,18:30,England: Premier League,Manchester Utd,Nottingham,86.8,10,8,hdJHLojR,15212946,1.28,no_goal,0-0,2026-12-27
+2026-12-27,21:00,England: Premier League,Crystal Palace,Arsenal,84.9,10,10,GEQx986L,15212949,1.29,no_goal,0-0,2026-12-27
