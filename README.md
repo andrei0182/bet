@@ -37,7 +37,7 @@ All options:
 | `--output PATH` | `output/matches.xlsx` | Where to save the Excel file. |
 | `--with-stats` | off | Also fetch Over/Under odds and per-team 1.5/2.5/3.5 hit-rate stats for every match (via plain HTTP requests — fast, no extra browser page load per match). Without this flag, only the match list and 1X2 odds are collected. |
 | `--max-matches N` | none | Limit how many matches get `--with-stats` data — useful for a quick test run before doing a full day. |
-| `--workers N` | 5 | Concurrent threads for the `--with-stats` requests. Higher is faster but risks `429 Too Many Requests` from the site under heavy load. |
+| `--workers N` | 3 | Concurrent threads for the `--with-stats` requests. Higher is faster but risks `429 Too Many Requests` from the site under heavy load. |
 | `--no-headless` | off | Show the Chrome window instead of running headless (for debugging the match-list step). |
 | `--verbose` | off | Debug-level logging. |
 
@@ -55,7 +55,7 @@ python main.py --date 2026-09-15 --with-stats --output output/2026-09-15.xlsx
 
 ## What's in the Excel file
 
-Two sheets, both formatted as sortable/filterable Excel Tables with a
+Three sheets, all formatted as sortable/filterable Excel Tables with a
 frozen header row:
 
 - **Matches** — one row per match: league, kick-off time, status, teams,
@@ -67,6 +67,8 @@ frozen header row:
 - **League Summary** — one row per league (plus an overall TOTAL row):
   match count, % of matches with stats available, average Over/Under
   odds, and average Over 2.5 probability.
+- **100% Over 2.5** — only the matches whose computed Over 2.5 probability
+  is 100%.
 
 Cup matches, single-leg knockout ties, and friendlies have no standings
 table on betexplorer.com, so their stats/probability fields are left
@@ -95,7 +97,7 @@ expected, not a bug.
   match into the `(stats_eligible, home_stats, away_stats, odds_ou)`
   tuple `main.py` uses.
 - `betscraper/export.py` — builds the DataFrame, computes probability
-  columns, and writes the formatted two-sheet `.xlsx`.
+  columns, and writes the formatted three-sheet `.xlsx`.
 - `main.py` — CLI entrypoint.
 - `tools/inspect_page.py` — selector-discovery helper, useful if
   betexplorer.com changes its markup in the future.
@@ -176,7 +178,7 @@ Local:
 
 ```bash
 pip install requests pytest
-pytest tests/
+python -m pytest tests/
 TELEGRAM_BOT_TOKEN=... TELEGRAM_CHAT_ID=... python fh_bot.py --test-telegram
 TELEGRAM_BOT_TOKEN=... TELEGRAM_CHAT_ID=... python fh_bot.py --morning --max-minutes 0
 ```
