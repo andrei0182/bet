@@ -32,7 +32,7 @@ python fh_bot.py --backtest 21 # cere istoricul în state/fh_history.csv
 - `fh_bot.py` nu are `--dry-run`. `--morning`, `--evening` și `--test-telegram` trimit pe canalul real dacă secretele sunt setate; `--morning` și `--evening` scriu și în `data/fh_picks.csv` chiar fără ele.
 - `data/*.csv` sunt jurnalele reale, comise automat de workflow-uri. Nu le edita, nu le regenera și nu le șterge. Fă `git pull --rebase` înainte de push.
 - Coloanele CSV vin din câmpurile `Pick` și `ValueBet`. Un câmp nou are nevoie de valoare implicită, iar rândurile care nu se pot citi sunt sărite și dispar la următoarea salvare.
-- Workflow-urile se repornesc singure la fiecare oră, de pe ramura pe care rulează. Ce ajunge pe `main` intră în producție la rularea următoare.
+- Workflow-urile se repornesc singure la fiecare oră, de pe ramura pe care rulează. Ramura principală este `claude/trusting-ramanujan-2xdf01`, nu `main`: ce ajunge acolo intră în producție la rularea următoare.
 - Workflow-urile instalează doar `requests`. Nu importa pandas sau selenium în `fhgoals/` ori `valuebets/`.
 - Nu scrie în log excepția întreagă de la Telegram: URL-ul conține tokenul.
 
